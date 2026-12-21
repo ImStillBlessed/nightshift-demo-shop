@@ -1,7 +1,7 @@
 # Night Shift Demo Shop
 
 A small Next.js 14 storefront (App Router) used as the **target repo** for the
-[Night Shift crew](https://github.com/) — an Omega agent team that patches CVEs and pays down
+[Night Shift crew](https://github.com/ImStillBlessed/nightshift) — an Omega agent team that patches CVEs and pays down
 SonarQube tech debt overnight.
 
 Its dependencies are pinned to versions with **known vulnerabilities on purpose**:
@@ -23,3 +23,7 @@ npm run dev
 ```
 
 Do not deploy this app: it exists to be fixed.
+
+## Licence
+
+Apache-2.0, see [LICENSE](LICENSE).
