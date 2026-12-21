@@ -21,5 +21,13 @@
   "devDependencies": {
     "eslint": "8.56.0",
     "eslint-config-next": "14.1.0"
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.20"
+    },
+    "flat-cache": {
+      "rimraf": "6.1.6"
+    }
   }
 }
